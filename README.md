@@ -1,10 +1,6 @@
-Estudio Ingeniería en Sistemas en Rosario. Armo herramientas que uso yo primero, y si sirven, las publico.
+Estudio Ingeniería en Sistemas en Rosario. 
 
-**Ahora**
-
-[`dager-method`](https://github.com/Vuadens/dager-method) es una skill de Claude para estudiar mejor sin vivir pegado a la silla
-
-**Antes**
+Algunos proyectos recientes:
 
 - `hades` es un sistema de gestión de gimnasio con socios, clases y cuotas, hecho en grupo para la facu ([frontend](https://github.com/Vuadens/DSW-Frontend) y [API](https://github.com/Vuadens/DSW-Backend))
 - [`parker`](https://github.com/Vuadens/Parker) es un descargador de video en tres capas, como demo de portfolio
