@@ -45,11 +45,3 @@
 <a href="https://www.linkedin.com/in/joaqu%C3%ADn-maza-4b25991a4/">
   <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
-
-<br><br>
-
-<hr>
-
-<p align="center">
-  <img alt="Frase de programación" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&animation=grow_out_in&quoteCategory=programming">
-</p>
